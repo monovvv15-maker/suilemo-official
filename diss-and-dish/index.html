@@ -1,51 +1,77 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#141414">
-<meta name="description" content="DISS &amp; DISH. — Sweet Lemonadeのダークサイド。SUSHI-JARO！ Official Visualizer。">
-<title>DISS &amp; DISH.｜スイレモ（Sweet Lemonade）公式ダークサイド</title>
-<link rel="canonical" href="https://monovvv15-maker.github.io/suilemo-official/diss-and-dish/">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#201a19">
+<title>DISS &amp; DISH. | Sweet Lemonade — DARK SIDE</title>
+<meta name="description" content="The dark side of Sweet Lemonade (スイートレモネード / スイレモ). Original music, social satire, and a little heart underneath.">
 <style>
-:root{color-scheme:dark;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;background:#141414;color:#f5f3ef}
-*{box-sizing:border-box}
-body{margin:0;min-width:0}
-main{max-width:600px;margin:auto;padding:clamp(32px,8vw,64px) 20px 32px;text-align:center}
-header{padding:24px 0 32px;border-bottom:1px solid #54504d}
-h1{font-size:clamp(30px,8vw,52px);line-height:1.15;letter-spacing:.07em;margin:0 0 12px;overflow-wrap:anywhere}
-.eyebrow,.series{font-size:12px;letter-spacing:.12em;color:#c5c0ba;margin:0;line-height:1.8}
-.release{margin:36px 0 32px}
-.release h2{font-size:clamp(26px,6vw,38px);margin:12px 0 4px;overflow-wrap:anywhere}
-.release-type{font-size:11px;color:#c5c0ba;letter-spacing:.18em}
-.cover{display:block;width:100%;max-width:500px;aspect-ratio:16/9;object-fit:contain;margin:20px auto;background:#222;border:1px solid #555;border-radius:6px;color:#eee;font-size:14px}
-.tagline{font-size:19px;line-height:1.7;margin:16px 0 22px}
-.copy{max-width:360px;margin:0 auto 22px;font-size:14px;line-height:1.9;color:#e0dcd5}
-a{color:inherit}
-.action{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;width:100%;max-width:340px;margin:0 auto;padding:12px 18px;border:1px solid #a9a39e;border-radius:99px;text-decoration:none;font-weight:700;font-size:14px;line-height:1.4}
-.watch{background:#f5f3ef;color:#141414}
-.reverse{background:transparent;color:#f5f3ef}
-a:focus-visible{outline:3px solid #f2cc77;outline-offset:4px}
-.note{max-width:380px;margin:24px auto 0;font-size:12px;line-height:1.8;color:#c5c0ba}
-nav{border-top:1px solid #54504d;padding:24px 0 0}
-nav p{font-size:12px;color:#c5c0ba}
-footer{font-size:11px;color:#b9b4ae;padding:30px 0 0}
-</style>
+:root{color-scheme:dark;--ink:#201a19;--paper:#f1e9db;--red:#ac383a;--muted:#c1b3a6;--line:#62534c;font-family:Arial,'Hiragino Kaku Gothic ProN',sans-serif;background:var(--ink);color:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:inherit}button,summary{font:inherit}button,a,summary{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e9bf77;outline-offset:5px}button{cursor:pointer}[hidden]{display:none!important}
+.preview-note{background:#372c32;color:#e4d4e2;text-align:center;padding:9px 16px;font-size:14px;line-height:1.6}
+.shell{max-width:1200px;margin:auto;padding:0 40px}.masthead{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid var(--line)}.brand-small{font-family:Georgia,serif;font-size:24px;font-weight:bold;text-decoration:none}.masthead span{font-size:14px;letter-spacing:.12em;color:var(--muted)}
+.hero{position:relative;padding:54px 0 48px}.hero .eyebrow{color:#d8bda1;font-size:14px;letter-spacing:.16em;margin:0 0 22px}.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(66px,11.6vw,148px);font-weight:normal;letter-spacing:-.07em;line-height:.88;margin:0;max-width:900px}.hero h1 span{color:#d4504c;font-style:italic}.hero-bottom{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-top:35px}.hero-bottom h2{font:italic normal clamp(28px,4vw,44px)/1.2 Georgia,serif;margin:0 0 14px}.intro{font-size:17px;color:var(--muted);line-height:1.8;max-width:510px;margin:0}.stamp{transform:rotate(8deg);border:2px solid #bd675a;color:#e1a18c;padding:18px 15px;text-align:center;flex:none;font-size:14px;line-height:1.6;letter-spacing:.09em}.stamp strong{font-size:19px;display:block}.divider{height:12px;background:repeating-linear-gradient(90deg,var(--paper) 0,var(--paper) 12px,transparent 12px,transparent 24px);opacity:.55;margin-bottom:34px}
+.menu{display:grid;grid-template-columns:1.15fr 1fr;background:var(--paper);color:var(--ink);margin-bottom:0;position:relative}.art{margin:0;padding:28px;background:#b03938;display:flex;flex-direction:column;justify-content:center;min-width:0}.art img{display:block;width:100%;height:auto;background:#111;border:1px solid #e1a196}.art figcaption{font-size:14px;line-height:1.7;color:#fff0de;display:flex;justify-content:space-between;gap:12px;margin-top:14px}.release{padding:38px 36px}.kicker{font-size:14px;letter-spacing:.13em;font-weight:bold;margin:0 0 28px}.release h2{font-family:Georgia,serif;font-size:clamp(34px,4vw,54px);line-height:1.08;letter-spacing:-.04em;margin:0 0 12px;overflow-wrap:anywhere}.release .tagline{font:italic 26px/1.3 Georgia,serif;margin:0 0 28px;color:#8a272a}.release p{font-size:17px;line-height:1.8}.release .ingredients{font-size:14px;border-top:1px solid #bcb0a0;padding-top:15px;margin-top:25px;color:#594a42}.watch{display:block;text-align:center;background:var(--ink);color:var(--paper);padding:17px 15px;text-decoration:none;font-size:16px;font-weight:bold;transition:background .15s}.watch:hover{background:#8a272a}.watch small{display:block;font-size:14px;line-height:1.5;font-weight:normal;color:#dfcfc0;margin-top:5px}
+.serving-note{color:var(--muted);font-size:14px;line-height:1.8;margin:18px 0 0;max-width:850px}.serving-note strong{color:var(--paper)}.jp{border-bottom:1px solid var(--line);padding:15px 0 20px;font-size:15px;color:var(--muted)}.jp summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--paper)}.jp p{line-height:1.9;max-width:650px;margin:12px 0}
+.aftertaste{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:58px 0 55px;align-items:start}.aftertaste h2{font:normal 40px/1.15 Georgia,serif;letter-spacing:-.04em;margin:0 0 17px}.aftertaste p{font-size:17px;line-height:1.8;color:var(--muted);max-width:430px}.bill-button{background:transparent;border:1px solid #b6a08b;color:var(--paper);padding:13px 22px;font-size:16px;min-height:48px}.bill-button:hover{background:#322722}.receipt{position:relative;background:#f0e8da;color:#28221f;padding:24px;transform:rotate(-2deg);max-width:330px;margin:22px auto 0;box-shadow:8px 9px 0 #120f0d}.receipt h3{font:normal 22px Georgia,serif;text-align:center;margin:0 0 14px}.receipt .receipt-sub{font-size:14px;text-align:center;color:#655447;margin:0 0 20px}.receipt dl{font-size:15px;line-height:1.8;margin:0}.receipt dl div{display:flex;justify-content:space-between;gap:14px}.receipt dd{margin:0;text-align:right}.receipt .total{border-top:1px dashed #806b57;padding-top:14px;margin-top:14px;font-weight:bold}.receipt .fineprint{font-size:14px;line-height:1.6;text-align:center;color:#655447;margin:20px 0 0}
+.welcome{border-left:2px solid var(--red);padding-left:22px}.welcome .small{font-size:14px;line-height:1.7}.return{display:inline-flex;align-items:center;justify-content:center;border-bottom:1px solid #d4b89c;min-height:46px;text-decoration:none;font-size:16px}.footer{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding:24px 0 30px;font-size:14px;color:var(--muted)}.footer p{margin:0;line-height:1.8}.footer strong{color:var(--paper);font-weight:normal}
+@media(max-width:760px){.shell{padding:0 22px}.masthead{padding:20px 0}.masthead span{font-size:14px;letter-spacing:.05em;max-width:140px;text-align:right}.hero{padding:44px 0 36px}.hero h1{font-size:clamp(65px,15vw,110px)}.hero-bottom{align-items:start;gap:20px}.hero-bottom h2{font-size:30px}.intro{font-size:16px}.stamp{padding:11px 9px;font-size:12px;max-width:115px}.stamp strong{font-size:15px}.menu{grid-template-columns:1fr}.art{padding:20px}.release{padding:30px 24px}.release h2{font-size:43px}.kicker{margin-bottom:22px}.aftertaste{grid-template-columns:1fr;gap:40px;padding:42px 0}.aftertaste h2{font-size:35px}.footer{align-items:start;flex-direction:column;gap:12px}}
+@media(max-width:390px){.shell{padding:0 18px}.hero-bottom{display:block}.stamp{margin:24px 0 0 auto;transform:rotate(5deg)}.hero .eyebrow{letter-spacing:.08em}.release{padding:28px 20px}.art figcaption{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* V02: retain the restaurant; let the approved sleeves keep their own visual identity. */
+.art{padding:28px;background:#ac383a}.art img{aspect-ratio:1/1;object-fit:contain;border:0;background:#fff}
+.sleeve-collection{padding:48px 0 0;border-top:1px solid var(--line);margin-top:34px}
+.collection-heading{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:23px}
+.collection-heading h2{font:normal 36px/1.2 Georgia,serif;letter-spacing:-.035em;margin:0}
+.collection-heading p{font-size:14px;line-height:1.7;color:var(--muted);margin:0;max-width:320px}
+.sleeve-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:880px}
+.sleeve{margin:0;min-width:0}.sleeve img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#fff}
+.sleeve figcaption{padding:17px 0 8px}.sleeve h3{font:normal 25px/1.3 Georgia,serif;margin:0 0 6px}
+.sleeve p{font-size:14px;color:var(--muted);line-height:1.7;margin:0}
+.signature-copy{font:italic 24px/1.55 Georgia,serif;color:#e5d6c4;margin:30px 0 0}
+@media(max-width:760px){.art{padding:20px}.sleeve-collection{padding-top:35px}.collection-heading{display:block}.collection-heading h2{font-size:31px;margin-bottom:12px}.sleeve-grid{gap:18px}.sleeve h3{font-size:21px}.signature-copy{font-size:22px}}
+@media(max-width:420px){.sleeve-grid{grid-template-columns:1fr;gap:28px}}
+
+/* V03: one upcoming work; the released visualizer remains the main course. */
+.next-course{display:grid;grid-template-columns:minmax(210px,280px) 1fr;gap:48px;align-items:center;margin-top:36px;padding:44px 0 18px;border-top:1px solid var(--line)}
+.next-sleeve{margin:0}.next-sleeve img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#fff}
+.next-copy{min-width:0}.next-copy .kicker{color:#d8bda1;margin:0 0 17px}.next-copy h2{font:normal clamp(27px,3.5vw,38px)/1.2 Georgia,serif;letter-spacing:-.035em;margin:0 0 18px;overflow-wrap:anywhere}
+.next-copy .next-line{font:italic 30px/1.3 Georgia,serif;color:var(--paper);margin:0 0 18px}.next-copy p{font-size:16px;line-height:1.85;color:var(--muted);margin:0 0 16px}.next-copy .next-jp{font-size:14px;color:#cfbeb0;margin-bottom:0}
+@media(max-width:760px){.next-course{grid-template-columns:1fr;gap:26px;padding-top:34px}.next-sleeve{width:min(260px,100%)}.next-copy .next-line{font-size:28px}}
+</style><link rel="canonical" href="https://monovvv15-maker.github.io/suilemo-official/diss-and-dish/">
+<meta property="og:type" content="website"><meta property="og:title" content="DISS &amp; DISH. | Sweet Lemonade — DARK SIDE">
+<meta property="og:description" content="Life’s absurd. Dig in. Songs with bite. A little heart underneath.">
+<meta property="og:url" content="https://monovvv15-maker.github.io/suilemo-official/diss-and-dish/">
+<meta property="og:site_name" content="Sweet Lemonade / スイートレモネード">
+<meta property="og:image" content="https://monovvv15-maker.github.io/suilemo-official/diss-and-dish/assets/sushi-jaro-v11.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://monovvv15-maker.github.io/suilemo-official/diss-and-dish/#webpage","url":"https://monovvv15-maker.github.io/suilemo-official/diss-and-dish/","name":"DISS & DISH. — Sweet Lemonade DARK SIDE","inLanguage":"en","about":{"@context":"https://schema.org","@type":"MusicGroup","@id":"https://monovvv15-maker.github.io/suilemo-official/#musicgroup","name":"Sweet Lemonade","alternateName":["スイートレモネード","スイレモ","すいーとれもねーど","すいれも","Suilemo"],"url":"https://monovvv15-maker.github.io/suilemo-official/","sameAs":["https://x.com/suilemo_3"]}}</script>
 </head>
 <body>
-<main>
-<header><h1>DISS &amp; DISH.</h1><p class="series">Sweet Lemonade — DARK SIDE</p></header>
-<section class="release" aria-labelledby="release-title">
-<p class="release-type">OFFICIAL VISUALIZER</p>
-<h2 id="release-title">SUSHI-JARO！</h2>
-<img class="cover" src="https://i.ytimg.com/vi/6hfG7bTAaMc/hqdefault.jpg" alt="SUSHI-JARO！のYouTubeサムネイル" width="480" height="360" loading="eager" decoding="async">
-<p class="tagline" lang="en">Life tastes good.</p>
-<p class="copy">社会の矛盾を、音楽とユーモアで描く。<br>命に値段はつけられない。</p>
-<a class="action watch" href="https://youtu.be/6hfG7bTAaMc" target="_blank" rel="noopener noreferrer" aria-label="SUSHI-JARO！ Official VisualizerをYouTubeで視聴（新しいタブ）">▶ Official Visualizer</a>
-<p class="note">本作品は社会風刺を目的としたフィクションです。特定の医薬品や適切な医療を否定するものではありません。</p>
+
+<div class="shell">
+<header class="masthead"><a class="brand-small" href="#home" aria-label="DISS and DISH home">D&amp;D.</a><span>THE DARK SIDE OF<br>SWEET LEMONADE</span></header>
+<main id="home">
+<section class="hero" aria-labelledby="brand-title"><p class="eyebrow">AFTER-HOURS MUSIC. HUMAN HOURS.</p><h1 id="brand-title">DISS <span>&amp;</span><br>DISH.</h1>
+<div class="hero-bottom"><div><h2>Life’s absurd. Dig in.</h2><p class="intro">We turn everyday absurdity into songs.<br>Some bite back. Please chew thoughtfully.</p></div><div class="stamp"><strong>A LITTLE BITE.</strong>A LITTLE HEART.</div></div></section>
+<div class="divider" aria-hidden="true"></div>
+<section class="menu" aria-labelledby="release-title">
+<figure class="art"><img src="./assets/sushi-jaro-v11.png" width="1254" height="1254" alt="SUSHI-JARO！ approved square cover: sushi, syringe, PRICELESS scale, and the white circle-heart-circle signature"><figcaption><span>THE HOUSE SPECIAL</span><span>NO RESERVATION REQUIRED.</span></figcaption></figure>
+<div class="release"><p class="kicker">ON THE MENU / OFFICIAL VISUALIZER</p><h2 id="release-title">SUSHI-JARO！</h2><p class="tagline">Life tastes good.</p><p>A helping of social satire.<br>A question about what we value.<br>Some things don’t belong on a price tag.</p><a class="watch" href="https://youtu.be/6hfG7bTAaMc" target="_blank" rel="noopener noreferrer" aria-label="Taste the trouble: watch SUSHI-JARO official visualizer on YouTube in a new tab">Taste the trouble<small>Watch SUSHI-JARO！ on YouTube</small></a><p class="ingredients">Contains: satire, music, and a little food for thought.</p></div>
 </section>
-<nav aria-label="Sweet Lemonadeへ戻る"><a class="action reverse" href="../index.html#diss-reverse-v01" aria-label="REVERSE. Sweet Lemonadeへ戻る">↔ REVERSE.</a><p>Sweet Lemonade</p></nav>
-<footer>© Sweet Lemonade</footer>
-</main>
-</body>
-</html>
+<p class="serving-note"><strong>A small serving note.</strong> This work is fictional social satire. It does not reject any particular medicine or appropriate medical care.</p>
+<details class="jp"><summary lang="ja">日本語でひとくち</summary><p lang="ja">DISS &amp; DISH. は、スイートレモネードのダークサイド。日常や社会の矛盾を、音楽とユーモアで描きます。</p><p lang="ja">『SUSHI-JARO！』— Life tastes good.<br>社会の矛盾を、音楽とユーモアで描く。命に値段はつけられない。</p><p lang="ja">本作品は社会風刺を目的としたフィクションです。特定の医薬品や適切な医療を否定するものではありません。</p></details>
+<section class="next-course" aria-labelledby="next-course-title">
+<figure class="next-sleeve"><img src="./assets/wara-peace-approved.png" width="1254" height="1254" alt="WARA &amp; PEACE. original jacket: white embossed circle-heart-circle, Sweet Lemonade, a red A, and Your move, Eminem."></figure>
+<div class="next-copy"><p class="kicker">IN THE KITCHEN</p><h2 id="next-course-title">WARA &amp; PEACE.</h2><p class="next-line">Something’s stirring.</p><p>A little laughter. A little peace.<br>A new music video is in the making.</p><p class="next-jp" lang="ja">ただいま仕込み中。<br>次の一皿、笑いと平和を少々。</p></div>
+</section>
+<section class="aftertaste" aria-label="Aftertaste">
+<div><h2>The bill, please.</h2><p>Because someone always asks<br>what all this is worth.</p><button type="button" class="bill-button" id="bill-button" aria-expanded="false" aria-controls="receipt">Ask for the bill</button>
+<div id="receipt" class="receipt" hidden aria-live="polite"><h3>DISS &amp; DISH.</h3><p class="receipt-sub">A LITTLE FOOD FOR THOUGHT</p><dl><div><dt>Music</dt><dd>On the house</dd></div><div><dt>A little trouble</dt><dd>Included</dd></div><div><dt>Humanity</dt><dd>Not for sale</dd></div><div class="total"><dt>TOTAL</dt><dd>PRICELESS</dd></div></dl><p class="fineprint">No payment. Just a point.<br>Take the feeling home.</p></div></div>
+<div class="welcome"><h2>Still here?<br>We like you already.</h2><p>Sharp words. Warm company.<br>There’s a little heart underneath.</p><a class="return" href="https://monovvv15-maker.github.io/suilemo-official/">Back to Sweet Lemonade</a><p class="small">Something a little sweeter?<br>We know three girls.</p></div>
+</section></main>
+<footer class="footer"><p><strong>DISS &amp; DISH.</strong><br>Music, served with a raised eyebrow.</p><p>© Sweet Lemonade<br>A music project. Not an actual restaurant.</p></footer></div>
+<script>
+const billButton=document.getElementById('bill-button');
+billButton.addEventListener('click',()=>{const opened=billButton.getAttribute('aria-expanded')!=='true';document.getElementById('receipt').hidden=!opened;billButton.setAttribute('aria-expanded',String(opened));billButton.textContent=opened?'Put it on my conscience':'Ask for the bill';});
+</script></body></html>
