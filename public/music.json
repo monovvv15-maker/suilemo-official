@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "limonene",
+      "title": "リモネン！",
+      "category": "GROUP",
+      "status": "公開中",
+      "url": "https://youtu.be/NwM8drqbMSU"
+    },
+    {
+      "id": "fullerene",
+      "title": "恋する♡フラーレン",
+      "category": "GROUP",
+      "status": "公開中",
+      "url": "https://youtu.be/4ayQyUQq2WI"
+    },
+    {
+      "id": "shiawase-jigoku",
+      "title": "幸せ地獄計画開始方",
+      "category": "GROUP",
+      "status": "公開中",
+      "url": "https://youtu.be/50ssc_6uaHM"
+    },
+    {
+      "id": "yellow",
+      "title": "マイナス思考×2",
+      "side": "front",
+      "category": "SOLO",
+      "url": null,
+      "thumbnail": null,
+      "status": "リンク準備中"
+    },
+    {
+      "id": "pink",
+      "title": "♾️",
+      "side": "front",
+      "category": "SOLO",
+      "url": null,
+      "thumbnail": null,
+      "status": "リンク準備中"
+    },
+    {
+      "id": "green",
+      "title": "パイパイスター！",
+      "side": "front",
+      "category": "SOLO",
+      "url": null,
+      "thumbnail": null,
+      "status": "リンク準備中"
+    },
+    {
+      "id": "merry-santa-cross",
+      "title": "メリー・サンタ・クロス！",
+      "side": "front",
+      "category": "GROUP",
+      "url": null,
+      "thumbnail": null,
+      "status": "リンク準備中"
+    },
+    {
+      "id": "yakitori",
+      "title": "YAKITORI.",
+      "side": "back",
+      "category": "GROUP",
+      "url": null,
+      "thumbnail": null,
+      "status": "リンク準備中"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "referencePublishedVideo": "NwM8drqbMSU",
+  "songs": [
+    {
+      "id": "yellow",
+      "title": "マイナス思考×2",
+      "hold": false,
+      "publishAt": "2026-12-26T20:30:00+09:00",
+      "hash": "f4c6535148a9299fcf1395b07678c31a25ebcef00bd2664f308a6246935dcb3e"
+    },
+    {
+      "id": "pink",
+      "title": "♾️",
+      "hold": false,
+      "publishAt": "2026-12-26T20:30:00+09:00",
+      "hash": "da164027d8441b9d73fa93daffa412ca14a15475057b64b459b318f60e63342c"
+    },
+    {
+      "id": "green",
+      "title": "パイパイスター！",
+      "hold": false,
+      "publishAt": "2026-12-26T20:30:00+09:00",
+      "hash": "81ae5817fe3edc090b48dce84eb967e6df7f7c3eaed511a380c0a6db22f97c2f"
+    },
+    {
+      "id": "merry-santa-cross",
+      "title": "メリー・サンタ・クロス！",
+      "publishAt": "2026-12-21T20:00:00+09:00",
+      "hold": false,
+      "hash": "5a0a38d06f982031617d8b2420a9f5889675d2e2a4f8edd31ba813aeff0e6a23"
+    },
+    {
+      "id": "yakitori",
+      "title": "YAKITORI.",
+      "publishAt": "2026-12-21T20:00:00+09:00",
+      "hold": false,
+      "hash": "acd2c383c421439b61ab60dc80b23ff95e128509b39d34b51e98c2552fc9ad6c"
+    }
+  ],
+  "channelId": "UCtRdlAsla_WOYDbQUIeJrww",
+  "authorUrl": "https://www.youtube.com/@suilemo",
+  "promotionPlanJST": {
+    "X": "2026-12-21T20:05:00+09:00",
+    "ChristmasVS": "2026-12-21T20:30:00+09:00"
+  }
+}

@@ -1,0 +1,35 @@
+name: Suilemo V05
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '1,6,11,16,21,26,31,41,51 11 21 12 *'
+    - cron: '31,36,41,46,51,56 11 26 12 *'
+    - cron: '7,27,47 12 21,26 12 *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: suilemo-v04
+jobs:
+  release:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.repository.full_name, 'monovvv15-maker/'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check dates
+        id: gate
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || "$(date -u +%Y%m%d)" =~ ^202612(21|26)$ ]]; then echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.gate.outputs.go == 'yes'
+        run: node sync.mjs
+      - if: steps.gate.outputs.go == 'yes'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+          retention-days: 1
+      - if: steps.gate.outputs.go == 'yes'
+        uses: actions/deploy-pages@v4
