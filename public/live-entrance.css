@@ -1,0 +1,52 @@
+/* SUIREMO LIVE – namespaced single shared homepage entrance. */
+dialog.sl-entrance:not([open]){display:none!important}
+dialog.sl-entrance{
+  position:fixed;inset:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;
+  margin:0;border:0;border-radius:0;padding:0;box-shadow:none;overflow:auto;overscroll-behavior:contain;
+  background:linear-gradient(160deg,rgba(11,16,25,.70),rgba(13,18,31,.88) 57%,rgba(15,18,27,.76));
+  color:#fff;isolation:isolate;scrollbar-width:thin;
+}
+dialog.sl-entrance::backdrop{background:rgba(6,10,17,.22);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+body.sl-fallback-open{overflow:hidden}
+body.sl-fallback-open .sl-entrance{z-index:2147483000;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.sl-ambient{position:fixed;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
+.sl-ambient i{position:absolute;width:min(76vw,640px);height:min(76vw,640px);border-radius:50%;opacity:.23;filter:blur(22px);animation:sl-drift 10s ease-in-out infinite alternate}
+.sl-ambient i:nth-child(1){left:-25%;top:10%;background:radial-gradient(circle,#ffe75d 0%,transparent 67%)}
+.sl-ambient i:nth-child(2){left:32%;top:49%;background:radial-gradient(circle,#42efb0 0%,transparent 67%);animation-delay:-3s}
+.sl-ambient i:nth-child(3){right:-25%;top:0;background:radial-gradient(circle,#ff83c9 0%,transparent 67%);animation-delay:-6s}
+@keyframes sl-drift{to{transform:translate3d(8%,7%,0);opacity:.32}}
+.sl-close{position:fixed;z-index:3;top:max(14px,env(safe-area-inset-top));right:max(15px,env(safe-area-inset-right));width:48px;height:48px;
+ display:grid;place-items:center;color:#fff;background:#18212a91;border:1px solid #ffffff55;border-radius:50%;font:300 34px/1 Arial,sans-serif;backdrop-filter:blur(6px)}
+.sl-close:hover{background:#ffffff25}
+.sl-close:focus-visible,.sl-start:focus-visible,.sl-reopen:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.sl-content{width:min(100%,680px);min-height:100%;margin:auto;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;
+ padding:max(60px,calc(env(safe-area-inset-top) + 58px)) max(20px,env(safe-area-inset-right)) max(34px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));gap:0}
+.sl-slogan{font-size:clamp(24px,5.6vw,40px);line-height:1.25;font-weight:760;letter-spacing:.07em;text-shadow:0 2px 14px #0008}
+.sl-slogan-en{font-size:14px;margin-top:8px;color:#e7e8ef;letter-spacing:.05em}
+.sl-lights{position:relative;display:flex;justify-content:center;align-items:center;gap:clamp(15px,5vw,32px);height:clamp(142px,26vh,210px);width:min(100%,370px);margin:7px 0 3px}
+.sl-stick{--c:#ffe960;--c2:#fff6a5;display:flex;align-items:center;flex-direction:column;width:42px;transform:rotate(var(--r));filter:drop-shadow(0 0 18px color-mix(in srgb,var(--c),transparent 22%));animation:sl-sway 4.8s ease-in-out infinite alternate}
+.sl-yellow{--r:-14deg;--c:#ffe456;--c2:#fff9b9;animation-delay:-1s}
+.sl-green{--r:0deg;--c:#54ffd2;--c2:#bcffe9;animation-delay:-2s}
+.sl-pink{--r:14deg;--c:#ff7cc4;--c2:#ffd2e9;animation-delay:-3s}
+.sl-tube{position:relative;width:34px;height:clamp(76px,16vh,128px);display:block;border-radius:12px 12px 6px 6px;border:1px solid #fff9;background:linear-gradient(90deg,var(--c),var(--c2) 38%,#fff 49%,var(--c2) 57%,var(--c));box-shadow:0 0 12px var(--c),0 0 42px color-mix(in srgb,var(--c),transparent 50%);overflow:hidden}
+.sl-tube b{position:absolute;inset:5px 7px;border:1px solid #fff7;border-radius:8px}
+.sl-handle{display:block;width:28px;height:41px;border-radius:3px 3px 9px 9px;background:linear-gradient(90deg,#252d38,#62687b 48%,#252b36);border:1px solid #ffffff4d}
+.sl-handle b{display:block;margin:7px auto;width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 5px var(--c)}
+@keyframes sl-sway{from{transform:rotate(calc(var(--r) - 3deg)) translateY(1px)}to{transform:rotate(calc(var(--r) + 3deg)) translateY(-3px)}}
+.sl-title{font:900 clamp(36px,9vw,72px)/.98 Arial,sans-serif;letter-spacing:-.055em;text-shadow:0 4px 28px #0008;margin:0}
+.sl-title span,.sl-title strong{display:block}
+.sl-title strong{font:inherit;letter-spacing:.07em;font-size:1.53em;background:linear-gradient(105deg,#ffed94 7%,#f8ffbb 30%,#9dfde0 49%,#ffc8e6 80%,#ff8fca);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #b9fbd94d);text-shadow:none}
+.sl-description{margin:19px 0 20px;color:#fff;font-size:clamp(14px,3.6vw,18px);line-height:1.65;font-weight:650;text-shadow:0 2px 6px #000b}
+.sl-description p[lang=en]{font-size:clamp(13px,3.3vw,16px);font-weight:450;white-space:normal;color:#e5e9f1}
+.sl-action{width:min(100%,340px)}
+.sl-coming,.sl-start{display:flex;min-height:54px;align-items:center;justify-content:center;padding:14px 24px;border-radius:99px;letter-spacing:.13em;font-weight:800;font-size:16px}
+.sl-coming{color:#e4e9ec;border:1px solid #d1deec69;background:#1f293d70;cursor:default}
+.sl-start{background:linear-gradient(100deg,#ffeb7d,#a5f6cb,#ffb9db);color:#101a27;border:1px solid #fff8;box-shadow:0 0 26px #b3ffda39;letter-spacing:.04em}
+.sl-reopen{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;width:min(calc(100% - 32px),1080px);min-height:58px;margin:18px auto 8px;padding:12px 20px;border:1px solid #cadbdc;border-radius:13px;background:#142334;color:#fff;font:700 16px/1.3 Arial,sans-serif}
+.sl-mini-lights{display:flex;gap:4px;align-items:center}.sl-mini-lights i{width:7px;height:21px;border-radius:6px;background:#ffe56e;box-shadow:0 0 6px #ffe56e}.sl-mini-lights i:nth-child(2){background:#66ffcc;box-shadow:0 0 6px #66ffcc}.sl-mini-lights i:nth-child(3){background:#ff8dc8;box-shadow:0 0 6px #ff8dc8}
+.sl-reopen-state{font-size:12px;letter-spacing:.08em;color:#d8e6eb;padding-left:9px;border-left:1px solid #ffffff55}
+.sl-reopen:focus-visible{outline-color:#159ed4}
+@media(max-height:650px){.sl-content{padding-top:65px;padding-bottom:24px}.sl-lights{height:120px}.sl-tube{height:72px}.sl-title{font-size:clamp(31px,8vw,49px)}.sl-description{margin:10px 0 14px}.sl-slogan{font-size:clamp(22px,5vw,30px)}}
+@media(prefers-reduced-motion:reduce){.sl-ambient i,.sl-stick{animation:none!important}.sl-entrance *,.sl-reopen{transition:none!important}}
+/* Override the existing homepage's global h1 foreground on the modal only. */
+.sl-entrance .sl-title>span{color:#f6f8ff}
